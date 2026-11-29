@@ -1,5 +1,5 @@
 # Pin WordPress so Dependabot can propose and classify security patch updates.
-FROM wordpress:7.1.5-php8.5-apache
+FROM wordpress:7.1.5-php8.5-apache@sha256:d06359ad3dd77b89e3f49f4ab633222b5367a81d63d4bdf02013b94442147674
 
 # Install required packages
 RUN apt-get update && DEBIAN_FRONTEND=noninteractive apt-get install -y \
